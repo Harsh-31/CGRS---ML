@@ -1,0 +1,47 @@
+{
+  "run_name": "CGRS_Global_tau_moderate",
+  "tau": 0.000481739712995477,
+  "final_rank": 64,
+  "test_acc": 90.62,
+  "test_loss": 0.40264517629146573,
+  "total_lora_params": 2359296,
+  "n_rank_changes": 6,
+  "rank_changes": [
+    {
+      "step": 1400,
+      "old_r": 16,
+      "new_r": 64,
+      "lambda": 0.003391365287825465
+    },
+    {
+      "step": 6200,
+      "old_r": 64,
+      "new_r": 52,
+      "lambda": 0.00014401359658222646
+    },
+    {
+      "step": 6800,
+      "old_r": 52,
+      "new_r": 64,
+      "lambda": 0.0007625023717992008
+    },
+    {
+      "step": 7200,
+      "old_r": 64,
+      "new_r": 52,
+      "lambda": 8.437870565103367e-05
+    },
+    {
+      "step": 7800,
+      "old_r": 52,
+      "new_r": 30,
+      "lambda": 0.00013232111814431846
+    },
+    {
+      "step": 8200,
+      "old_r": 30,
+      "new_r": 64,
+      "lambda": 0.0020758623722940683
+    }
+  ]
+}

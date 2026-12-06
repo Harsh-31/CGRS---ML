@@ -1,0 +1,14 @@
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+nohup.out
+
+# Paper PDF and macOS metadata
+*.pdf
+.DS_Store
